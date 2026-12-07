@@ -1,10 +1,5 @@
-getprop ro.build.fingerprint
-getprop ro.build.tags
-getprop ro.build.type
 getprop ro.boot.verifiedbootstate
 getprop ro.boot.flash.locked
 getprop ro.boot.vbmeta.device_state
-getprop ro.product.model
-getprop ro.build.version.security_patch
-
-getprop | grep -iE 'carrier|channel|sku|cust'
+getprop ro.build.fingerprint
+getprop ro.build.version.incremental
